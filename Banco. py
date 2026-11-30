@@ -4,4 +4,4 @@ print("Gosto em conhecer" + nome)
 saldo=0.00
 deposito=int(input("Quanto é que deseja depositar")) 
 saldo = saldo + deposito 
-print("O seu saldo é:" saldo)
+print("O seu saldo é:", saldo)
