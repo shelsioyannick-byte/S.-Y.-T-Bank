@@ -3,3 +3,4 @@ nome=input("O Seu nome por favor")
 print("Gosto em conhecer" + nome)
 saldo=0.00
 Depósito=int(input("Quanto é que deseja depositar")) 
+saldo = saldo + Depósito 
