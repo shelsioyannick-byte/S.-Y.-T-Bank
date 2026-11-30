@@ -1,1 +1,2 @@
 print("Bem vindo ao banco S.Y.T")
+nome=input("O Seu nome por favor")
