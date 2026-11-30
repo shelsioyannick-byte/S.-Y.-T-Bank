@@ -2,4 +2,4 @@ print("Bem vindo ao banco S.Y.T")
 nome=input("O Seu nome por favor")
 print("Gosto em conhecer" + nome)
 saldo=0.00
-Depósito=input("Quanto é que deseja depositar")) 
+Depósito=int(input("Quanto é que deseja depositar")) 
